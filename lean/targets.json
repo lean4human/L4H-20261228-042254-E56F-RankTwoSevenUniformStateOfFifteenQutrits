@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "cb31cae462f4ae82b15b389ba1eada8a08156ad68e6f42d8703721d93027bdd4",
-      "source": {
-        "revision": "88b40f8663af198667677fbe47b8183eab5d0e6c",
-        "path": "README.md",
-        "sha256": "25b9e620cafafca6648a276b04a018083f141bf826da4f0556a4104c539b962c",
-        "authors": [
-          "Palash Pandya"
-        ],
-        "locator": "Section 5, page 6, second sentence of the paragraph beginning For fifteen qutrits",
-        "prior_credit": "Pandya gave the earlier rank nine construction and posed the attainability question after excluding pure states. Zhang, Pang, Fei and Zheng studied uniform mixed states at smaller sizes."
-      },
       "reading": {
         "en": {
           "statement": "Does there exist a density operator $\\rho$ of rank exactly two on $(\\mathbb C^3)^{\\otimes 15}$ such that for every seven-element set $S$ of sites, $\\operatorname{Tr}_{S^c}(\\rho)=I_{2187}/2187$?",
@@ -35,7 +23,43 @@
           "title": "十五个三能级系统的秩二态能否让任意七方的约化态都最大混合？",
           "value": "答案可以判定，仅将两个纯态混合，能否使任意七方都只能看到最大混合态。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "A single pure state has rank one and fails the rank test. A missing diagonal row on the retained side gives zero instead of the required positive entry. A rank two state supported on two computational words has a reduction supported on at most two words and also fails.",
+        "correspondence": {
+          "conclusion": "Every off-diagonal entry vanishes and each of the 2187 diagonal entries equals the reciprocal of 2187 for the same operator and every split.",
+          "correspondence": "Any seven-element subset admits an enumeration of itself and its complement, giving the required bijection. Conversely the left summand of each split selects seven sites. Reordering the traced labels permutes a finite sum and reordering kept labels preserves equality of the two words. Smaller reductions follow by taking further partial traces.",
+          "definitions": "A product basis vector is indexed by a function from the sites to three labels. A split assigns the sites bijectively to seven kept and eight traced positions. For fixed kept row and column, summing over a common omitted word computes precisely the partial trace.",
+          "hypotheses": "Positive semidefiniteness includes Hermiticity and nonnegative quadratic forms. All vectors have finite support. The trace is one and the complex image dimension is exactly two. No projector, stabilizer or symmetry requirement is present.",
+          "reviewer": "site-review-ziiQBwlzuDj0pl4qD_65eDdIRg2-NS7CXeidFIKV238",
+          "scope": "Only the mixed-state question in Section 5 is proposed. The pure-state theorem supplies context. No equality between purities of complementary subsystems is imposed.",
+          "source_statement": "The prescribed marginals are those of the density matrices discussed in the first sentence after Theorem 1. They have every seven-party reduction maximally mixed."
+        },
+        "dependencies": "Mathlib supplies finite sums, matrices, positivity, trace and rank. The target contains no assumption of the earlier construction or of the pure state exclusion.",
+        "domains": "The matrices are over the complex numbers. Site, local and basis indices are finite. A bijection of positions makes assembly unique for each pair of words.",
+        "evidence": {
+          "audit_sha256": "28df073030d1816088fc9f0e7a113cdc77c5a7c5a754f6482d3dfa1c605c8e5c",
+          "owner_pull_request": 1,
+          "proposal_sha256": "705ce3e50a67c72179cb20f7c37ac7fe02147397c4e48dccec050980ea886f06"
+        },
+        "nonvacuity": "Mixing any two distinct computational basis projectors with positive weights summing to one gives a rank two density operator. The normalized full identity has all required marginals. These separate examples leave simultaneous feasibility open.",
+        "preparer": "site-publication-88b40f8663af198667677fbe47b8183eab5d0e6c",
+        "reviewer": "site-review-ziiQBwlzuDj0pl4qD_65eDdIRg2-NS7CXeidFIKV238",
+        "source_sha256": "25b9e620cafafca6648a276b04a018083f141bf826da4f0556a4104c539b962c",
+        "target_digest": "cb31cae462f4ae82b15b389ba1eada8a08156ad68e6f42d8703721d93027bdd4"
+      },
+      "source": {
+        "authors": [
+          "Palash Pandya"
+        ],
+        "locator": "Section 5, page 6, second sentence of the paragraph beginning For fifteen qutrits",
+        "path": "README.md",
+        "prior_credit": "Pandya gave the earlier rank nine construction and posed the attainability question after excluding pure states. Zhang, Pang, Fei and Zheng studied uniform mixed states at smaller sizes.",
+        "revision": "88b40f8663af198667677fbe47b8183eab5d0e6c",
+        "sha256": "25b9e620cafafca6648a276b04a018083f141bf826da4f0556a4104c539b962c"
+      },
+      "state": "ready",
+      "target_digest": "cb31cae462f4ae82b15b389ba1eada8a08156ad68e6f42d8703721d93027bdd4"
     }
   }
 }

@@ -1,0 +1,99 @@
+{
+  "clauses": [
+    {
+      "excerpt": "fifteen qutrits",
+      "id": "systems",
+      "lean_fragment": "∃ ρ : QutritOperator 15",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "a state",
+      "id": "density",
+      "lean_fragment": "ρ.PosSemidef ∧ ρ.trace = 1",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "rank two",
+      "id": "rank",
+      "lean_fragment": "ρ.rank = 2",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "the prescribed marginals",
+      "id": "cuts",
+      "lean_fragment": "∀ (s : SplitFifteen) (a c : TernaryLabel 7)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "prescribed marginals",
+      "id": "reduction",
+      "lean_fragment": "sevenSiteTrace ρ s a c = if a = c then (1 : ℂ) / 2187 else 0",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-88b40f8663af198667677fbe47b8183eab5d0e6c",
+  "reading": {
+    "en": {
+      "contribution": "The formulation tests every entry of every required reduction and allows arbitrary weights in the spectral decomposition.",
+      "credit": "Palash Pandya asked the question and provided the pure state obstruction and an earlier construction with nine components.",
+      "motivation": "Every group of seven observers must see a completely random joint state. Can a mixture of only two pure states achieve this for all groups at once?",
+      "statement": "Does there exist a density operator $\\rho$ of rank exactly two on $(\\mathbb C^3)^{\\otimes 15}$ such that for every seven-element set $S$ of sites, $\\operatorname{Tr}_{S^c}(\\rho)=I_{2187}/2187$?",
+      "title": "Can a rank two state of fifteen qutrits have every seven-party reduction maximally mixed?"
+    },
+    "zh": {
+      "contribution": "形式化逐项核对每个所需约化态的矩阵元，并允许谱分解使用任意符合条件的权重。",
+      "credit": "Palash Pandya 提出了这个问题，给出了纯态不可能的证明，并在较早的论文中构造了九个分量的例子。",
+      "motivation": "任意七位观察者手里的联合状态都必须完全随机。只混合两个纯态，能否对所有七人组同时做到这一点？",
+      "statement": "在 $(\\mathbb C^3)^{\\otimes 15}$ 上，是否存在秩恰为二的密度算符 $\\rho$，使得对每个含七个位置的集合 $S$ 都有 $\\operatorname{Tr}_{S^c}(\\rho)=I_{2187}/2187$？",
+      "title": "十五个三能级系统的秩二态能否让任意七方的约化态都最大混合？"
+    }
+  },
+  "repository": "lean4human/L4H-20261228-042254-E56F-RankTwoSevenUniformStateOfFifteenQutrits",
+  "review_scope": {
+    "boundary_cases": "A single pure state has rank one and fails the rank test. A missing diagonal row on the retained side gives zero instead of the required positive entry. A rank two state supported on two computational words has a reduction supported on at most two words and also fails.",
+    "correspondence": {
+      "conclusion": "Every off-diagonal entry vanishes and each of the 2187 diagonal entries equals the reciprocal of 2187 for the same operator and every split.",
+      "correspondence": "Any seven-element subset admits an enumeration of itself and its complement, giving the required bijection. Conversely the left summand of each split selects seven sites. Reordering the traced labels permutes a finite sum and reordering kept labels preserves equality of the two words. Smaller reductions follow by taking further partial traces.",
+      "definitions": "A product basis vector is indexed by a function from the sites to three labels. A split assigns the sites bijectively to seven kept and eight traced positions. For fixed kept row and column, summing over a common omitted word computes precisely the partial trace.",
+      "hypotheses": "Positive semidefiniteness includes Hermiticity and nonnegative quadratic forms. All vectors have finite support. The trace is one and the complex image dimension is exactly two. No projector, stabilizer or symmetry requirement is present.",
+      "reviewer": "site-review-ziiQBwlzuDj0pl4qD_65eDdIRg2-NS7CXeidFIKV238",
+      "scope": "Only the mixed-state question in Section 5 is proposed. The pure-state theorem supplies context. No equality between purities of complementary subsystems is imposed.",
+      "source_statement": "The prescribed marginals are those of the density matrices discussed in the first sentence after Theorem 1. They have every seven-party reduction maximally mixed."
+    },
+    "dependencies": "Mathlib supplies finite sums, matrices, positivity, trace and rank. The target contains no assumption of the earlier construction or of the pure state exclusion.",
+    "domains": "The matrices are over the complex numbers. Site, local and basis indices are finite. A bijection of positions makes assembly unique for each pair of words.",
+    "nonvacuity": "Mixing any two distinct computational basis projectors with positive weights summing to one gives a rank two density operator. The normalized full identity has all required marginals. These separate examples leave simultaneous feasibility open.",
+    "preparer": "site-publication-88b40f8663af198667677fbe47b8183eab5d0e6c",
+    "reviewer": "site-review-ziiQBwlzuDj0pl4qD_65eDdIRg2-NS7CXeidFIKV238",
+    "source_sha256": "25b9e620cafafca6648a276b04a018083f141bf826da4f0556a4104c539b962c",
+    "target_digest": "cb31cae462f4ae82b15b389ba1eada8a08156ad68e6f42d8703721d93027bdd4"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Palash Pandya"
+    ],
+    "locator": "Section 5, page 6, second sentence of the paragraph beginning For fifteen qutrits",
+    "path": "README.md",
+    "prior_credit": "Pandya gave the earlier rank nine construction and posed the attainability question after excluding pure states. Zhang, Pang, Fei and Zheng studied uniform mixed states at smaller sizes.",
+    "revision": "88b40f8663af198667677fbe47b8183eab5d0e6c",
+    "sha256": "25b9e620cafafca6648a276b04a018083f141bf826da4f0556a4104c539b962c"
+  },
+  "source_digest": "25b9e620cafafca6648a276b04a018083f141bf826da4f0556a4104c539b962c",
+  "sources": {
+    "README.md": {
+      "sha256": "25b9e620cafafca6648a276b04a018083f141bf826da4f0556a4104c539b962c"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Analysis.Matrix.PosDef\nimport Mathlib.LinearAlgebra.Matrix.Rank\nimport Mathlib.LinearAlgebra.Matrix.Trace\nimport Mathlib.Data.Fintype.Pi\n\nopen scoped ComplexOrder\n\nabbrev TernaryLabel (n : ℕ) := Fin n → Fin 3\nabbrev QutritOperator (n : ℕ) := Matrix (TernaryLabel n) (TernaryLabel n) ℂ\nabbrev SplitFifteen := Fin 15 ≃ (Fin 7 ⊕ Fin 8)\n\ndef assembleTrits (s : SplitFifteen) (a : TernaryLabel 7) (b : TernaryLabel 8) :\n    TernaryLabel 15 :=\n  fun i => Sum.elim a b (s i)\n\nnoncomputable def sevenSiteTrace (ρ : QutritOperator 15) (s : SplitFifteen)\n    (a c : TernaryLabel 7) : ℂ :=\n  ∑ b : TernaryLabel 8, ρ (assembleTrits s a b) (assembleTrits s c b)\n\ndef wishpool_target_prop : Prop :=\n  ∃ ρ : QutritOperator 15, ρ.PosSemidef ∧ ρ.trace = 1 ∧ ρ.rank = 2 ∧\n    ∀ (s : SplitFifteen) (a c : TernaryLabel 7),\n      sevenSiteTrace ρ s a c = if a = c then (1 : ℂ) / 2187 else 0\n",
+    "state": "preparing",
+    "target_digest": "cb31cae462f4ae82b15b389ba1eada8a08156ad68e6f42d8703721d93027bdd4"
+  },
+  "target_id": "proposition"
+}
