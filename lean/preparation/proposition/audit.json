@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Its basis has three to the fifteenth power words, and choosing a seven-site subset leaves eight sites.",
+      "clause": "systems",
+      "conclusion": "This establishes exactly the Hilbert space described in the question about fifteen qutrits.",
+      "definitions": "A basis word maps each site to one of three labels and labels both matrix rows and columns.",
+      "dependencies": "Finite function spaces and the matrix type determine the tensor-product coordinate model.",
+      "hypotheses": "The matrix is complex and the local dimension at each specified site is exactly three.",
+      "nonvacuity": "The normalized identity and each normalized basis projection are matrices of the advertised type.",
+      "quantifiers": "The existential quantifier chooses one operator on the product of fifteen ordered sites.",
+      "scope_and_credit": "Pandya page six uses the same fifteen qutrits as the pure-state discussion on page one.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A zero matrix is positive semidefinite but fails the trace equation, as expected.",
+      "clause": "density",
+      "conclusion": "Either rank-two spectrum can be unequal, because positivity and normalization impose no fixed eigenvalue.",
+      "definitions": "Positive semidefiniteness means Hermiticity with nonnegative quadratic forms, while trace is the diagonal sum.",
+      "dependencies": "Mathlib's positive semidefinite and trace definitions are used directly on the full matrix.",
+      "hypotheses": "Unit trace excludes the zero matrix and makes the positive operator a density operator.",
+      "nonvacuity": "A convex mixture of two orthogonal basis projectors with positive weights has trace one.",
+      "quantifiers": "The positivity and trace requirements apply to the one existential operator before any choice of marginal.",
+      "scope_and_credit": "The mixed-state use of density matrices follows the terminology immediately below Theorem 1.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A single nonzero pure projector has rank one and cannot pass this equality.",
+      "clause": "rank",
+      "conclusion": "Attaining the rank lower bound means rank two among the density operators having the prescribed reductions.",
+      "definitions": "The matrix rank is the dimension of the image over the complex field.",
+      "dependencies": "The prior pure-state result is explanatory and is not an axiom or premise of the Lean target.",
+      "hypotheses": "Neither rank one nor rank nine meets the exactly-two equality, even if other conditions hold.",
+      "nonvacuity": "A positive mixture of two orthogonal basis projectors achieves rank two independently of marginal constraints.",
+      "quantifiers": "Rank exactly two is imposed on the entire operator, uniformly for the chosen state.",
+      "scope_and_credit": "Pandya's earlier Proposition 1 gives a rank-nine upper example; page six asks about rank two.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The same retained set with two different enumerations yields the same identity operator test.",
+      "clause": "cuts",
+      "conclusion": "Every seven-site subset is represented, and reorderings alter only which basis word names a matrix entry.",
+      "definitions": "A kept position comes from the left summand and a discarded position comes from the right summand.",
+      "dependencies": "Finite permutations permute the omitted labels in the defining sum and preserve equality of retained labels.",
+      "hypotheses": "Bijection avoids duplicated positions and ensures the discarded sites are precisely the complement.",
+      "nonvacuity": "There are choices such as the first seven kept positions and the last eight discarded, as well as their reassignments.",
+      "quantifiers": "Every bijection of the fifteen positions onto seven kept and eight discarded positions is quantified.",
+      "scope_and_credit": "The source requires all seven-site reductions; it does not privilege consecutive or symmetric subsets.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The sum has 6561 discarded words. For the normalized full identity, the diagonal sum is therefore six thousand five hundred sixty-one divided by three to the fifteenth power.",
+      "clause": "reduction",
+      "conclusion": "The equation sets diagonal entries to one over 2187 and every off-diagonal entry to zero.",
+      "definitions": "Each term in the partial trace uses the same discarded word for the row and the column.",
+      "dependencies": "The finite summation and verified assembly identity show the partial trace is basis indexed without adding a symmetry assumption.",
+      "hypotheses": "Assembly joins the words via a bijection, so no entry outside the joint tensor basis is tested.",
+      "nonvacuity": "The Lean boundary calculation proves this normalized identity relation; its rank still exceeds two.",
+      "quantifiers": "For every split, every retained row and column word is checked against its identity matrix entry.",
+      "scope_and_credit": "The seven-reduction convention is stated in the introduction and Section 2.1, and carried to the rank question on page six.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "705ce3e50a67c72179cb20f7c37ac7fe02147397c4e48dccec050980ea886f06",
+  "repository": "lean4human/L4H-20261228-042254-E56F-RankTwoSevenUniformStateOfFifteenQutrits",
+  "reviewer_operation": "site-review-ziiQBwlzuDj0pl4qD_65eDdIRg2-NS7CXeidFIKV238",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "One complex density matrix must have exactly rank two and satisfy every seven-party identity simultaneously. All fifteen parties have three local basis labels. A finite bijection expresses the selected seven sites and their complement without restricting which subset is selected. The target preserves the unrestricted eigenvalues of the proposed mixed state.",
+  "source_digest": "25b9e620cafafca6648a276b04a018083f141bf826da4f0556a4104c539b962c",
+  "target_id": "proposition"
+}
