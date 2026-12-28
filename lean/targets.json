@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261228-042254-E56F-RankTwoSevenUniformStateOfFifteenQutrits",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "cb31cae462f4ae82b15b389ba1eada8a08156ad68e6f42d8703721d93027bdd4",
+      "source": {
+        "revision": "88b40f8663af198667677fbe47b8183eab5d0e6c",
+        "path": "README.md",
+        "sha256": "25b9e620cafafca6648a276b04a018083f141bf826da4f0556a4104c539b962c",
+        "authors": [
+          "Palash Pandya"
+        ],
+        "locator": "Section 5, page 6, second sentence of the paragraph beginning For fifteen qutrits",
+        "prior_credit": "Pandya gave the earlier rank nine construction and posed the attainability question after excluding pure states. Zhang, Pang, Fei and Zheng studied uniform mixed states at smaller sizes."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does there exist a density operator $\\rho$ of rank exactly two on $(\\mathbb C^3)^{\\otimes 15}$ such that for every seven-element set $S$ of sites, $\\operatorname{Tr}_{S^c}(\\rho)=I_{2187}/2187$?",
+          "title": "Can a rank two state of fifteen qutrits have every seven-party reduction maximally mixed?",
+          "value": "The answer would determine whether mixing just two pure states can make every seven-party reduction completely mixed."
+        },
+        "zh": {
+          "statement": "在 $(\\mathbb C^3)^{\\otimes 15}$ 上，是否存在秩恰为二的密度算符 $\\rho$，使得对每个含七个位置的集合 $S$ 都有 $\\operatorname{Tr}_{S^c}(\\rho)=I_{2187}/2187$？",
+          "title": "十五个三能级系统的秩二态能否让任意七方的约化态都最大混合？",
+          "value": "答案可以判定，仅将两个纯态混合，能否使任意七方都只能看到最大混合态。"
+        }
+      }
+    }
+  }
 }
